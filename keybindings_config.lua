@@ -98,7 +98,8 @@ _M.auto_input_methods = {
 	["com.openai.codex"] = pinyin,
 	["com.microsoft.VSCode"] = pinyin,
 	["com.google.antigravity"] = pinyin,
-	["com.moonshot.kimichat"] = pinyin,
+	["com.kimi.code.desktop"] = pinyin,
+	["com.deepseek.dsh"] = pinyin,
 }
 
 -- App启动或隐藏
@@ -108,7 +109,7 @@ _M.apps = {
 	{ prefix = { "Option" }, key = "F", message = "Finder", bundleId = "com.apple.finder" },
 	{ prefix = { "Option" }, key = "I", message = "Ghostty", bundleId = "com.mitchellh.ghostty" },
 	{ prefix = { "Option" }, key = "C", message = "Chrome", bundleId = "com.google.Chrome" },
-	{ prefix = { "Option" }, key = "D", message = "WPS", bundleId = "com.kingsoft.wpsoffice.mac" },
+	{ prefix = { "Option" }, key = "D", message = "DeepSeek Harness", bundleId = "com.deepseek.dsh" },
 	{ prefix = { "Option" }, key = "O", message = "Obsidian", bundleId = "md.obsidian" },
 	{ prefix = { "Option" }, key = "M", message = "Mail", bundleId = "com.apple.mail" },
 	{ prefix = { "Option" }, key = "P", message = "Postman", bundleId = "com.postmanlabs.mac" },
@@ -117,9 +118,10 @@ _M.apps = {
 	{ prefix = { "Option" }, key = "L", message = "Codex", bundleId = "com.openai.codex" },
 	{ prefix = { "Option" }, key = "N", message = "Antigravity", bundleId = "com.google.antigravity" },
 	{ prefix = { "Option" }, key = "V", message = "VSCode", bundleId = "com.microsoft.VSCode" },
-	{ prefix = { "Option" }, key = "K", message = "Kimi", bundleId = "com.moonshot.kimichat" },
+	{ prefix = { "Option" }, key = "K", message = "Kimi", bundleId = "com.kimi.code.desktop" },
 	{ prefix = { "Option" }, key = "J", message = "Tuitui", bundleId = "mac.im.qihoo.net" },
 	{ prefix = { "Option" }, key = "W", message = "WeChat", bundleId = "com.tencent.xinWeChat" },
+	{ prefix = { "Option" }, key = "U", message = "UTM", bundleId = "com.utmapp.UTM" },
 }
 
 -- 窗口管理: 改变窗口位置
