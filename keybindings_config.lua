@@ -113,15 +113,15 @@ _M.apps = {
 	{ prefix = { "Option" }, key = "O", message = "Obsidian", bundleId = "md.obsidian" },
 	{ prefix = { "Option" }, key = "M", message = "Mail", bundleId = "com.apple.mail" },
 	{ prefix = { "Option" }, key = "P", message = "Postman", bundleId = "com.postmanlabs.mac" },
-	{ prefix = { "Option" }, key = "E", message = "Excel", bundleId = "com.microsoft.Excel" },
+	{ prefix = { "Option" }, key = "E", message = "WPS", bundleId = "com.kingsoft.wpsoffice.mac" },
 	{ prefix = { "Option" }, key = "A", message = "Claude", bundleId = "com.anthropic.claudefordesktop" },
 	{ prefix = { "Option" }, key = "L", message = "Codex", bundleId = "com.openai.codex" },
 	{ prefix = { "Option" }, key = "N", message = "Antigravity", bundleId = "com.google.antigravity" },
 	{ prefix = { "Option" }, key = "V", message = "VSCode", bundleId = "com.microsoft.VSCode" },
 	{ prefix = { "Option" }, key = "K", message = "Kimi", bundleId = "com.kimi.code.desktop" },
-	{ prefix = { "Option" }, key = "J", message = "Tuitui", bundleId = "mac.im.qihoo.net" },
 	{ prefix = { "Option" }, key = "W", message = "WeChat", bundleId = "com.tencent.xinWeChat" },
 	{ prefix = { "Option" }, key = "U", message = "UTM", bundleId = "com.utmapp.UTM" },
+	{ prefix = { "Option" }, key = "J", message = "Tuitui", bundleId = "mac.im.qihoo.net" },
 }
 
 -- 窗口管理: 改变窗口位置
